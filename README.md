@@ -5,7 +5,7 @@ A full-stack Library Management System built with **Spring Boot** (backend) and 
 ---
 ## Screenshots
 
-![Dashboard](screenshots/dashboard.png.png)
+![Dashboard](SS/dashboard.png.png)
 
 ## 🗂️ Project Structure
 
